@@ -426,6 +426,19 @@ Like every scanner it is pattern-based: a clean scan is evidence, not proof, and
 
 ---
 
+### shisan12323/giky-api-visual-planner
+**Link:** https://github.com/shisan12323/giky-api-visual-planner/blob/7e894edac96bd933d539e4aea6cf74e843b023b6/skills/giky-listing-variants/SKILL.md
+**Description:** A merchant uses one approved packshot and a variant-to-swatch map to prepare image-edit requests, continuity checks and per-variant estimates before committing to a batch.
+**Signals:** 0 stars / 0 forks / no licence declared / last push 2026-12-02
+
+**Analysis.** Useful for small storefronts that need the same composition across variants. Each draft names the details to preserve and the variant ID it belongs to, so the merchandiser can review colour changes and expected spend before sending any approved image to [Giky API](https://gikyapi.com/).
+
+The source is first-party and new. Adoption is unverified, the file has no declared redistribution licence, and a generated draft still needs human review against the real swatch. The public catalogue must supply a matching schema and price for a live quote. Rendering uses a separately authorized client and prepaid credits. I verified project-local file installation; Claude Code runtime and actual outputs are untested here.
+
+**Use it if:** you have an approved packshot and swatch map, and you need an itemized plan for consistent product listing variants.
+
+---
+
 ### kepano/obsidian-skills
 **Link:** https://github.com/kepano/obsidian-skills
 **Description:** Agent skills for Obsidian - teaches the agent to use the Obsidian CLI and open formats including Markdown, Bases and JSON Canvas.

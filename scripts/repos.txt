@@ -22,6 +22,7 @@ Orchestra-Research/AI-Research-SKILLs
 NVIDIA/SkillSpector
 mukul975/Anthropic-Cybersecurity-Skills
 calesthio/OpenMontage
+shisan12323/giky-api-visual-planner
 kepano/obsidian-skills
 coreyhaines31/marketingskills
 K-Dense-AI/scientific-agent-skills
