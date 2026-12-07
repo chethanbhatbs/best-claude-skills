@@ -8,7 +8,7 @@ Every entry gives you the three things you actually need:
 2. **Description** - what the skill does, in one line.
 3. **Analysis** - who it is for, what it is good at, and where it falls short.
 
-**All numbers in this README were pulled from the GitHub REST API on 2026-08-25.** Stars, forks, licence and last-push dates are verified facts as of that date. The *Analysis* lines are editorial judgement based on each project's stated scope plus those signals - they are not a line-by-line audit of every skill file. Re-run `scripts/refresh-stats.sh` to refresh the numbers.
+**Numbers in this README were pulled from the GitHub REST API on 2026-08-25, except `cooldk/kunavo-claude-plugin`, refreshed on 2026-12-07.** Stars, forks, licence and last-push dates are verified facts as of their respective snapshot dates. The *Analysis* lines are editorial judgement based on each project's stated scope plus those signals - they are not a line-by-line audit of every skill file. Re-run `scripts/refresh-stats.sh` to refresh the numbers.
 
 > New to skills? A Skill is a folder with a `SKILL.md` (name + description + instructions), optionally bundled with scripts and reference files. The agent reads the description, decides when the skill applies, and loads the body only then. Spec: [anthropics/skills/spec](https://github.com/anthropics/skills/tree/main/spec).
 
@@ -423,6 +423,19 @@ Like every scanner it is pattern-based: a clean scan is evidence, not proof, and
 **Check the licence before you build on it: AGPL-3.0 is the only copyleft licence on this list.** If you offer a modified version as a network service, AGPL's obligations reach you. That is a decision for whoever owns your legal risk, not an afterthought. Scale also means weight - this is a system to commit to, not a skill to try.
 
 **Use it if:** video production is core work and AGPL is acceptable to you.
+
+---
+
+### cooldk/kunavo-claude-plugin
+**Link:** https://github.com/cooldk/kunavo-claude-plugin
+**Description:** A first-party Kunavo skill for catalog lookup, text requests, image/video/music tasks, and per-key usage through MCP tools or curl.
+**Signals:** 0 stars / 0 forks / MIT / last push 2026-11-28
+
+**Analysis.** Useful for an agent already using Kunavo's hosted API: the skill specifies catalog and price checks, a single task submission followed by polling, idempotency handling after uncertain submissions, and separate usage/balance reads. Its focus is the lifecycle of paid media tasks, rather than the broader production pipeline covered by OpenMontage above. The operator publishes the skill and its API reference together.
+
+The MIT license covers the skill, not free model generation: calls need a Kunavo key and prepaid balance. It is specific to this service and has no independent adoption signal yet. Local source images are uploaded to publicly addressable URLs, so they must be suitable for that exposure. This entry is based on source inspection, not an end-to-end Claude-client or model-quality evaluation.
+
+**Use it if:** you already use Kunavo and want the agent to handle catalog selection, task polling and per-key spend reporting.
 
 ---
 
