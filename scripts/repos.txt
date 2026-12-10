@@ -27,6 +27,7 @@ coreyhaines31/marketingskills
 K-Dense-AI/scientific-agent-skills
 phuryn/pm-skills
 AgriciDaniel/claude-seo
+akii-technologies-ltd/akii-seo-ai-search-optimizer
 Donchitos/Claude-Code-Game-Studios
 yusufkaraaslan/Skill_Seekers
 virgiliojr94/book-to-skill

@@ -491,6 +491,19 @@ SEO guidance decays faster than almost any domain on this list, so the 2026-08-2
 
 ---
 
+### akii-technologies-ltd/akii-seo-ai-search-optimizer
+**Link:** https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer
+**Description:** A Claude Code plugin for technical SEO audits, structured data, content translation, and broken-link checks.
+**Signals:** 80 stars / 7 forks / MIT / last push 2026-12-03
+
+**Analysis.** This pack is useful when developers need to adapt pages for several markets in an existing codebase. The translation workflow researches search terms for the target locale and handles hreflang, alongside site audits and schema work.
+
+The audit and schema skills overlap with other SEO packs in this section. AI visibility output is an estimate based on public evidence. Observations from Ahrefs Brand Radar require a connected account.
+
+**Use it if:** You maintain a multilingual site and want SEO checks and translation in the same Claude Code workflow.
+
+---
+
 ### Donchitos/Claude-Code-Game-Studios
 **Link:** https://github.com/Donchitos/Claude-Code-Game-Studios
 **Description:** Turns Claude Code into a game-dev studio - 49 agents, 72 workflow skills and a coordination system mirroring a real studio hierarchy.
